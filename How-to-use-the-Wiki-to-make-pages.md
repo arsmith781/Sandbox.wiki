@@ -21,7 +21,7 @@ This header will be displayed under the 'First one!' header.
 
 And this header was made in a similar fashion `# Another header` on its own line. But what if I want to link people to headers in the event the header is very far down?
 
-Well to do that simply use the following `[Go to the first one](#first-one)`. Notice how the URL changes at the top of the page. In general, this is the format `[text to be shown](#header-to-go-to)`.  
+Well to do that simply use the following text `[Go to the first one](#first-one)`. Notice how the URL changes at the top of the page when clicked. In general, this is the format `[text to be shown](#header-to-go-to)`.  
 
 > [!CAUTION]
 > The URL is all lower case, no gap next to the pound sign, and dashes where spaces were
