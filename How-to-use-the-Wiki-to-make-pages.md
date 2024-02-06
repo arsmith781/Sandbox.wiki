@@ -111,11 +111,13 @@ No one wants to shift through their wiki after making it and manually create a t
    - [Despite Being a Sub Sub Header I Am Still Useful](#despite-being-a-sub-sub-header-i-am-still-useful)
 7. [Adding Code](#adding-code)
 8. [Creating a Table of Contents](#creating-a-table-of-contents)
-9. [TLDR](#tldr)
+9. [External Documents](#external-documents)
+10. [TLDR](#tldr)
 
-If you working a regular doc (such as the read me) github will automatically create this for you. Go to the readme of an example repo to check it out
 
-[Read me page](https://github.com/arsmith781/Sandbox#)
+If you're working on a regular doc (such as the read me) github will automatically create this for you. Go to this example (external repo) to see it
+
+[Example Read me page](https://github.com/arsmith781/Sandbox#)
 
 ***
 # TLDR
