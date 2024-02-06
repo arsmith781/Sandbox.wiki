@@ -1,3 +1,6 @@
+# Table of Contents
+[Go to last one](#-Ending-Notes)
+
 This document is meant to show how to use the github wiki to create documentation. The first example is making a header called "First one!" This is done by doing the following: `# First one!` on a line itself. Notice how # First One! in the last sentence looks cool. To do that all you do is use the 'battick' character. This is the character next to the left of the 1 key and shares the key with the tilde. Simple enclose text with it and it will look good. `Like so. The shift key doesn't need to be entered`
 
 
