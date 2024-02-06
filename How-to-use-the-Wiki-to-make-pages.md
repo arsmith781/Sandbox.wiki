@@ -127,7 +127,7 @@ To link to a header use this `[text to show](#header-name)'. Note that everythin
 
 To make text `Like this` use the "battick" character. This is to the left of the 1 key. 
 
-See this link about making a table of contents and the disclaimer [Making a table of contents](#-creating-a-table-of-contents
+See this link about making a table of contents and the disclaimer [Creating a Table of Contents](#creating-a-table-of-contents)
 
 Insert a code block by copying and pasting your code surrounded by ` ```languange `. EX: ` ```python`
 
