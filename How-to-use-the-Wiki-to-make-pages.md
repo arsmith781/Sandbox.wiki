@@ -41,7 +41,19 @@ Notice in the top right your 'Edit Mode' should be set to 'Markdown' when editin
 
 Notice the change on the right how subheader now appears under 'Ending notes'. Now check out doing a sub-sub header.
 
-You make bullet points using the `-, *, 
+You make bullet points using the `- or *` symbol and indents (tab or spaces). Similarly using numbers to create a list
+
+1. First
+    - second
+       - third
+2. Example
+    - ex1
+    - ex2
+
+You can make also make a horizontal line via `***` on a line by itself.
+***
+after line
+
 
 ### New Lines
 An annoying caveat with this is making new lines. 
@@ -60,6 +72,23 @@ This will also change the right side. Finally, let's go back to the top since th
 `[space after #](# first-one)`: [space after #](# first-one)
 
 [Go to the table of contents](#Top-of-page)
+
+# Adding code
+Say your doc is about making a function with python and you want to add some code in. Simply copy and paste your code put into a block with 3 batticks ` ``` `
+
+```
+dec exampleFuncion(self, first, second):
+    return first + second
+```
+
+But my IDE has colors and I need those!! No fret. Reference this link 
+[More on code block](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks)
+Or use this ` ```python` for the first 3 batticks
+
+```python
+dec exampleFuncion(self, first, second):
+    return first + second
+```
 
 # Creating a table of contents
 No one wants to shift through their wiki after making it and manually create a table of contents, so use chatGBT for that. Use this prompt
@@ -92,7 +121,9 @@ To link to a header use this `[text to show](#header-name)'. Note that everythin
 
 To make text `Like this` use the "battick" character. This to the left of the 1 key. 
 
-See this headers about making a table of contents and the disclaimer [Making a table of contents](#-creating-a-table-of-contents
+See this link about making a table of contents and the disclaimer [Making a table of contents](#-creating-a-table-of-contents
+
+Insert a code block by copy and paste your code surround by ` ```languange `. EX: ` ```python`
 
 Reference this site for stuff like the caution block I used. Insert link by hitting the 2 paperclips in the tool bar [Reference Doc](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
