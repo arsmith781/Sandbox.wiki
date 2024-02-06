@@ -81,6 +81,7 @@ No one wants to shift through their wiki after making it and manually create a t
     - [Despite Being a Sub Sub Header I Am Still Useful](#despite-being-a-sub-sub-header-i-am-still-useful)
 7. [Creating a Table of Contents](#creating-a-table-of-contents)
 
+If you working a regular doc (such as the read me) github will automatically create this for you.
 
 # TLDR
 Make a new header via `# Header name`. You can subheaders by adding more hashtags
